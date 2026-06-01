@@ -1,0 +1,9 @@
+- Fixed Point(s)
+- remove pragma 1
+- refactor ObjectRenderer
+- user interfaces
+- obj file renderer
+- refactor all type of drawing
+- selecting object
+- object attribute ( color, position )
+- make scene is real 3 dimentional

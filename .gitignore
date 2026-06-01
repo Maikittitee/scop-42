@@ -1,2 +1,5 @@
 *.o
 window
+.vscode/
+.DS_Store
+scop
